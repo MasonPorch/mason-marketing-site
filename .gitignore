@@ -1,0 +1,36 @@
+# Dependencies & build
+node_modules
+dist
+dist-ssr
+*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Contact form submissions (local API)
+data/messages.json
+data/*.json
+!data/.gitkeep
+
+# Env
+.env
+.env.*
+!.env.example
+
+# TypeScript build info
+*.tsbuildinfo
